@@ -1,0 +1,29 @@
+{
+  "_note": "Project id (project.json) -> discipline id -> data kind -> Excel source. Re-read every sync cycle: add or change a link and it is picked up without a restart. 'link' = anonymous SharePoint share link; 'file' = optional local (OneDrive-synced) .xlsx path, used first when it exists. Entries with neither are skipped. Supported kinds: timesheet.",
+  "taloja": {
+    "coordination": {
+      "timesheet": {
+        "link": "https://aarveeho-my.sharepoint.com/:x:/g/personal/rv60_aarveeho_onmicrosoft_com/IQAfblp6fNjgQYtlejkAYXmLAZugyKbVCyw_Ut4FNlLteLc?e=1vsHqR",
+        "file": ""
+      }
+    },
+    "hh": {},
+    "structure": {},
+    "geotech": {},
+    "architecture": {},
+    "mep": {}
+  },
+  "dholera": {
+    "coordination": {
+      "timesheet": {
+        "link": "https://aarveeho-my.sharepoint.com/:x:/g/personal/rv60_aarveeho_onmicrosoft_com/IQCXw3DXmOCLT5UEg7l1jhusAfFNYUJAEe67vMxHt2jPlug?e=dCdeRo",
+        "file": ""
+      }
+    },
+    "hh": {},
+    "structure": {},
+    "geotech": {},
+    "architecture": {},
+    "mep": {}
+  }
+}

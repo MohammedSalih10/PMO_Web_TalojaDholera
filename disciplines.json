@@ -1,0 +1,11 @@
+{
+  "_note": "Discipline list shown in the UI, in this order. Data per discipline comes from sources.json; people are placed in a discipline by disciplinary_members.xlsx, whose column headers match an id, label, abbr or any extra spelling listed in names.",
+  "disciplines": [
+    { "id": "coordination", "label": "Coordination", "color": "#3b82f6", "abbr": "COORD" },
+    { "id": "geotech", "label": "Geotechnical", "color": "#8b5cf6", "abbr": "GEO" },
+    { "id": "structure", "label": "Structure", "color": "#f59e0b", "abbr": "STRUC", "names": ["Structures"] },
+    { "id": "architecture", "label": "Architecture", "color": "#ec4899", "abbr": "ARCH" },
+    { "id": "hh", "label": "H&H", "color": "#10b981", "abbr": "H&H" },
+    { "id": "mep", "label": "MEP", "color": "#06b6d4", "abbr": "MEP" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "_note": "Projects selectable in the UI. 'id' keys the project's sources in sources.json; 'default' is opened first. Leave code/phase empty and budget null to hide them. Re-read on every request.",
+  "default": "taloja",
+  "projects": [
+    { "id": "taloja", "name": "Taloja Data Centre", "code": "", "phase": "", "budget": null },
+    { "id": "dholera", "name": "Dholera Data Centre", "code": "", "phase": "", "budget": null }
+  ]
+}
