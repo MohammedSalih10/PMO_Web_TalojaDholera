@@ -1,6 +1,6 @@
 """PMO web platform server: JSON API + built frontend + background Excel sync.
 
-  python server.py                     # http://localhost:8000, sync every 5 s (source=auto)
+  python server.py                     # http://localhost:8765, sync every 5 s (source=auto)
   python server.py --port 8080 --no-sync
 
 Excel sources per discipline are configured in sources.json.
@@ -469,7 +469,7 @@ def make_handler(db_path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--host", default="127.0.0.1")
-    ap.add_argument("--port", type=int, default=8000)
+    ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--db", default=data_refresh.DEFAULT_DB)
     ap.add_argument("--no-sync", action="store_true", help="serve only; don't run the Excel sync thread")
     ap.add_argument("--source", choices=["auto", "link", "file"], default="auto")
