@@ -193,7 +193,7 @@ def _parse_sheet(xml_bytes, sheet_name, strings):
             continue
         cells = grid[r]
         resource = str(cells.get(res_col, "")).strip()
-        if not resource:  # totals row etc.
+        if not resource or resource.lower() == "total":  # totals row etc. (some sheets label it "Total")
             continue
         resources.add(resource)  # listed in the roster even if every date cell below is blank
         sno = cells.get(sno_col) if sno_col else None
