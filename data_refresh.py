@@ -28,7 +28,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_DB = os.path.join(HERE, "pmo.db")
+DEFAULT_DB = os.path.join(HERE, "data", "pmo.db")
 DEFAULT_SOURCES = os.path.join(HERE, "sources.json")
 
 NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
@@ -263,6 +263,7 @@ def _migrate(con):
 
 
 def open_db(path):
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     con = sqlite3.connect(path)
     _migrate(con)
     con.executescript(SCHEMA)

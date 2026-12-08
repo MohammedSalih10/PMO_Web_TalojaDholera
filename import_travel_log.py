@@ -1,7 +1,7 @@
 """One-time import of "Data Centers - Travel Log.xlsx" into the portal's expenses table.
 
   python import_travel_log.py                 # dry run: prints what would be imported
-  python import_travel_log.py --apply         # writes to pmo.db (safe to re-run: existing ids are left untouched)
+  python import_travel_log.py --apply         # writes to data/pmo.db (safe to re-run: existing ids are left untouched)
 
 One expense per cost line (Flight / Per diem / Accommodation), status "pending".
   - project:    a leg touching Ahmedabad -> dholera, touching Mumbai -> taloja
@@ -119,7 +119,7 @@ def build(path, roster):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--xlsx", default=DEFAULT_XLSX)
-    ap.add_argument("--db", default=os.path.join(ROOT, "pmo.db"))
+    ap.add_argument("--db", default=server.data_refresh.DEFAULT_DB)
     ap.add_argument("--apply", action="store_true", help="write to the database (default: dry run)")
     args = ap.parse_args()
 
